@@ -13,66 +13,130 @@
   <meta property="og:url" content="https://sneersncheers.de/">
   <meta property="og:image" content="https://sneersncheers.de/assets/social.png">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1><img class="logo" src="assets/logo/schriftzug-weiss.svg" alt="Sneers 'n Cheers"></h1>
-    <p class="tagline">Irish Folk aus Niederbayern. Live, mehrstimmig, zum Mitsingen.</p>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="topbar">
+    <nav class="nav" aria-label="Hauptmenü">
+      <a class="nav-logo" href="#top"><img src="assets/logo/schriftzug-weiss.svg" alt="Sneers 'n Cheers, zum Seitenanfang" width="120" height="43"></a>
+      <ul>
+        <li><a href="#termine">Termine</a></li>
+        <li><a href="#band">Band</a></li>
+        <li><a href="#fotos">Fotos</a></li>
+        <li><a href="#booking">Booking</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <img class="hero" src="assets/band.jpg" width="1600" height="982" alt="Die fünf Musiker von Sneers 'n Cheers sitzen auf einem Stahlträger hoch über der Stadt">
+  <section class="hero" id="top">
+    <img class="hero-img" src="assets/band.jpg" width="1600" height="982" alt="Die fünf Musiker von Sneers 'n Cheers sitzen auf einem Stahlträger hoch über der Stadt">
+    <div class="hero-text">
+      <h1><img class="hero-logo" src="assets/logo/schriftzug-weiss.svg" alt="Sneers 'n Cheers" width="480" height="170"></h1>
+      <p class="tagline">Irish Folk aus Niederbayern. Live, mehrstimmig, zum Mitsingen.</p>
+      <p class="hero-actions">
+        <a class="btn" href="#termine">Termine</a>
+        <a class="btn btn-ghost" href="#booking">Booking anfragen</a>
+      </p>
+    </div>
+  </section>
 
-  <main>
-    <section id="termine">
+  <main id="inhalt">
+    <section id="termine" class="section">
       <h2>Termine</h2>
-      <p class="tour">Tour 2027</p>
-      <ul class="termine">
-        <li><time datetime="2027-01-22">22.01.</time> Haus 111</li>
-        <li><time datetime="2027-03-15">15.03.</time> St. Patrick FRG</li>
-        <li><time datetime="2027-03-20">20.03.</time> Auerbach</li>
-        <li><time datetime="2027-04-10">10.04.</time> Woidhoamat</li>
-        <li><time datetime="2027-05-14">14.05.</time> Paul Theater</li>
-        <li><time datetime="2027-06-04">04.06.</time> Stadtfest Geiselhöring</li>
-        <li><time datetime="2027-06-05">05.06.</time> SPD Loiching</li>
-        <li><time datetime="2027-10-23">23.10.</time> Beim Huber</li>
-      </ul>
+      <p class="kicker">Tour 2027</p>
+      <ol class="gigs">
+        <li class="gig card">
+          <time class="date" datetime="2027-01-22"><span class="dow">Fr</span><span class="day">22</span><span class="mon">Jan</span></time>
+          <div class="gig-info"><h3>Haus 111</h3><p>Einlass und Beginn folgen</p></div>
+          <span class="ticket">Tickets folgen</span>
+        </li>
+        <li class="gig card">
+          <time class="date" datetime="2027-03-15"><span class="dow">Mo</span><span class="day">15</span><span class="mon">Mär</span></time>
+          <div class="gig-info"><h3>St. Patrick FRG</h3><p>Einlass und Beginn folgen</p></div>
+          <span class="ticket">Tickets folgen</span>
+        </li>
+        <li class="gig card">
+          <time class="date" datetime="2027-03-20"><span class="dow">Sa</span><span class="day">20</span><span class="mon">Mär</span></time>
+          <div class="gig-info"><h3>Auerbach</h3><p>Einlass und Beginn folgen</p></div>
+          <span class="ticket">Tickets folgen</span>
+        </li>
+        <li class="gig card">
+          <time class="date" datetime="2027-04-10"><span class="dow">Sa</span><span class="day">10</span><span class="mon">Apr</span></time>
+          <div class="gig-info"><h3>Woidhoamat</h3><p>Einlass und Beginn folgen</p></div>
+          <span class="ticket">Tickets folgen</span>
+        </li>
+        <li class="gig card">
+          <time class="date" datetime="2027-05-14"><span class="dow">Fr</span><span class="day">14</span><span class="mon">Mai</span></time>
+          <div class="gig-info"><h3>Paul Theater</h3><p>Einlass und Beginn folgen</p></div>
+          <span class="ticket">Tickets folgen</span>
+        </li>
+        <li class="gig card">
+          <time class="date" datetime="2027-06-04"><span class="dow">Fr</span><span class="day">04</span><span class="mon">Jun</span></time>
+          <div class="gig-info"><h3>Stadtfest Geiselhöring</h3><p>Einlass und Beginn folgen</p></div>
+          <span class="ticket">Tickets folgen</span>
+        </li>
+        <li class="gig card">
+          <time class="date" datetime="2027-06-05"><span class="dow">Sa</span><span class="day">05</span><span class="mon">Jun</span></time>
+          <div class="gig-info"><h3>SPD Loiching</h3><p>Einlass und Beginn folgen</p></div>
+          <span class="ticket">Tickets folgen</span>
+        </li>
+        <li class="gig card">
+          <time class="date" datetime="2027-10-23"><span class="dow">Sa</span><span class="day">23</span><span class="mon">Okt</span></time>
+          <div class="gig-info"><h3>Beim Huber</h3><p>Einlass und Beginn folgen</p></div>
+          <span class="ticket">Tickets folgen</span>
+        </li>
+      </ol>
       <p class="placeholder">[PLATZHALTER: Einlass, Beginn, Eintritt und Ticket-Links je Termin, später aus Eventfrog verlinken]</p>
     </section>
 
-    <section id="ueber-uns">
-      <h2>Über uns</h2>
-      <p>Sneers 'n Cheers spielen Irish Folk, so wie er im Pub funktioniert: laut genug zum Mitsingen, leise genug, dass man sich dazwischen noch unterhalten kann. Seit 2023 sind wir in Niederbayern unterwegs, mit Fiddle, Gitarre, Banjo, Mandoline, Tin Whistle, Low Whistle, Steirischer und Bodhrán, und mit mehreren Stimmen. Samstagabend ohne Plan? Haben wir geändert.</p>
+    <section id="band" class="section">
+      <h2>Die Band</h2>
+      <p class="lead">Sneers 'n Cheers spielen Irish Folk, so wie er im Pub funktioniert: laut genug zum Mitsingen, leise genug, dass man sich dazwischen noch unterhalten kann. Seit 2023 sind wir in Niederbayern unterwegs, mit Fiddle, Gitarre, Banjo, Mandoline, Tin Whistle, Low Whistle, Steirischer und Bodhrán, und mit mehreren Stimmen. Samstagabend ohne Plan? Haben wir geändert.</p>
       <p class="placeholder">[ENTWURF: Bandtext bitte von der Band prüfen lassen]</p>
       <ul class="members">
-        <li>Brian <span>Fiddle, Gitarre, Gesang</span></li>
-        <li>Andi <span>Banjo, Mandoline</span></li>
-        <li>Lugge <span>Gitarre, Gesang</span></li>
-        <li>Simon <span>Steirische, Bodhrán</span></li>
-        <li>Mich <span>Tin Whistle, Low Whistle, Mandoline, Bodhrán</span></li>
+        <li class="card"><h3>Brian</h3><p>Fiddle, Gitarre, Gesang</p></li>
+        <li class="card"><h3>Andi</h3><p>Banjo, Mandoline</p></li>
+        <li class="card"><h3>Lugge</h3><p>Gitarre, Gesang</p></li>
+        <li class="card"><h3>Simon</h3><p>Steirische, Bodhrán</p></li>
+        <li class="card"><h3>Mich</h3><p>Tin Whistle, Low Whistle, Mandoline, Bodhrán</p></li>
       </ul>
     </section>
 
-    <section id="fotos">
+    <section id="fotos" class="section">
       <h2>Fotos und Video</h2>
       <div class="photos">
-        <div>Foto 1</div><div>Foto 2</div><div>Foto 3</div>
+        <div class="card">Foto 1</div><div class="card">Foto 2</div><div class="card">Foto 3</div>
       </div>
       <p class="placeholder">[PLATZHALTER: Link zu einem Video, Instagram oder YouTube]</p>
     </section>
 
-    <section id="kontakt">
-      <h2>Kontakt und Booking</h2>
-      <p>Anfragen für Auftritte: <a href="mailto:booking@sneersncheers.de">booking@sneersncheers.de</a></p>
-      <p>
-        <a href="#">Instagram</a> · <a href="#">Facebook</a>
-      </p>
+    <section id="booking" class="section">
+      <h2>Booking</h2>
+      <div class="booking card">
+        <p class="lead">Ihr sucht Live-Musik für euren Pub, euer Fest oder eure Feier? Schreibt uns.</p>
+        <p><a class="btn" href="mailto:booking@sneersncheers.de">booking@sneersncheers.de</a></p>
+        <p class="small">Fragen zu Tickets: <a href="mailto:tickets@sneersncheers.de">tickets@sneersncheers.de</a></p>
+        <ul class="social">
+          <li><a href="https://www.instagram.com/sneers_n_cheers/" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><path d="M17.5 6.5h.01"/></svg>
+            Instagram</a></li>
+          <li><a href="https://www.facebook.com/sneersncheers" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            Facebook</a></li>
+        </ul>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <a href="impressum.html">Impressum</a>
-    <a href="datenschutz.html">Datenschutz</a>
+  <footer class="footer">
+    <img src="assets/logo/schriftzug-weiss.svg" alt="" width="150" height="53">
+    <p>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </p>
   </footer>
 </body>
 </html>
