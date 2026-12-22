@@ -46,10 +46,11 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Streifen oben: grün, weiß, orange */
+/* Streifen oben: grün, weiß, orange; bleibt beim Scrollen über dem Menü stehen */
 body::before {
   content: "";
   display: block;
+  position: sticky; top: 0; z-index: 10;
   height: 6px;
   background: linear-gradient(90deg, var(--green) 33.3%, var(--cream) 33.3% 66.6%, var(--orange) 66.6%);
 }
@@ -66,7 +67,7 @@ a:hover { color: var(--orange); }
 
 /* Menü */
 .topbar {
-  position: sticky; top: 0; z-index: 10;
+  position: sticky; top: 6px; z-index: 10;
   background: rgb(13 12 10 / .92);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--line);
@@ -201,6 +202,13 @@ a.ticket:hover { background: var(--orange); color: var(--bg); }
 
 /* Fotos */
 .gigs-note { margin-top: 1.5rem; text-align: center; }
+.past { max-width: 48rem; margin: 2.5rem auto 0; }
+.past summary { padding: .8rem; list-style: none; cursor: pointer; text-align: center; font: 600 .85rem/1.4 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--orange); }
+.past summary::-webkit-details-marker { display: none; }
+.past summary::after { content: " +"; }
+.past[open] summary::after { content: " \2212"; }
+.past .gigs { margin-top: 1rem; }
+.past .gig { opacity: .75; }
 .photos { display: grid; gap: 12px; grid-template-columns: 1fr; margin-top: 2rem; }
 .photos .full { grid-column: 1 / -1; }
 @media (min-width: 600px) { .photos { grid-template-columns: repeat(2, 1fr); } }

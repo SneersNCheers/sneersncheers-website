@@ -90,6 +90,10 @@
         </li>
       </ol>
       <p class="small gigs-note">Tickets und Fragen dazu: <a href="mailto:tickets@sneersncheers.de">tickets@sneersncheers.de</a></p>
+      <details class="past" hidden>
+        <summary>Vergangene Termine</summary>
+        <ol class="gigs"></ol>
+      </details>
     </section>
   </main>
 
@@ -107,9 +111,18 @@
     <p>Fotos: © Tom Zettel</p>
   </footer>
   <script>
-    // Vergangene Termine ausblenden, am Konzerttag selbst bleibt der Termin stehen
+    // Vergangene Termine wandern nach unten (neueste zuerst), am Konzerttag selbst bleibt der Termin oben
     const heute = new Date().toLocaleDateString('sv');
-    document.querySelectorAll('.gig time').forEach(t => { if (t.dateTime < heute) t.closest('.gig').remove(); });
+    const past = document.querySelector('.past');
+    document.querySelectorAll('.gig').forEach(gig => {
+      const datum = gig.querySelector('time').dateTime;
+      if (datum >= heute) return;
+      const p = gig.querySelector('.gig-info p');
+      p.textContent = p.textContent.split(' · ')[0] + ' · ' + datum.slice(0, 4);
+      gig.querySelector('.ticket')?.remove();
+      past.querySelector('ol').prepend(gig);
+      past.hidden = false;
+    });
   </script>
 </body>
 </html>
