@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sneers 'n Cheers – Links</title>
+  <meta name="description" content="Sneers 'n Cheers – Fine Irish Music seit 2023. Termine, Instagram, Facebook, YouTube, Booking.">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sneers 'n Cheers – Links">
+  <meta property="og:description" content="Termine, Instagram, Facebook, YouTube, Booking.">
+  <meta property="og:url" content="https://sneersncheers.de/links.html">
+  <meta property="og:image" content="https://sneersncheers.de/assets/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .links-page { max-width: 30rem; margin: 0 auto; padding: 2rem 16px 0; text-align: center; }
+    .links-logo { width: min(80%, 20rem); }
+    .links-photo { display: block; margin: 1.5rem 0 0; border: 1px solid var(--line); }
+    .links { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 12px; }
+    .links a {
+      display: flex; align-items: center; justify-content: center; gap: .6rem; min-height: 52px; padding: .8rem 1rem;
+      background: var(--surface); border: 1px solid var(--line); color: var(--cream); text-decoration: none;
+      font: 600 .9rem/1.2 var(--body); letter-spacing: .12em; text-transform: uppercase;
+      transition: border-color .2s, color .2s;
+    }
+    .links a:hover { border-color: var(--orange); color: var(--orange); }
+    .links a.main { background: var(--cream); border-color: var(--cream); color: var(--bg); }
+    .links a.main:hover { background: var(--orange); border-color: var(--orange); }
+    .links svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .links-page .footer { margin-top: 2.5rem; }
+  </style>
+</head>
+<body>
+  <main class="links-page">
+    <h1 style="margin:0;line-height:0"><img class="links-logo" src="assets/logo/schriftzug-weiss.svg" alt="Sneers 'n Cheers" width="480" height="170"></h1>
+
+    <img class="links-photo" src="assets/band.jpg" srcset="assets/band-klein.jpg 1000w, assets/band.jpg 2000w" sizes="(min-width: 480px) 448px, 100vw" width="2000" height="1333" style="width:100%;height:auto" alt="Die fünf Musiker von Sneers 'n Cheers an der Theke eines Irish Pubs">
+
+    <ul class="links">
+      <li><a class="main" href="termine.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        Termine</a></li>
+      <li><a href="https://www.instagram.com/sneers_n_cheers/" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><path d="M17.5 6.5h.01"/></svg>
+        Instagram</a></li>
+      <li><a href="https://www.facebook.com/sneersncheers" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        Facebook</a></li>
+          <li><a href="https://www.youtube.com/@SneersnCheersFINEIRISHMUSIC" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg>
+            YouTube</a></li>
+      <li><a href="booking.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        Booking</a></li>
+    </ul>
+
+    <footer class="footer">
+      <p><a href="index.html">Zur Homepage</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p>
+      <p>Fotos: © Tom Zettel</p>
+    </footer>
+  </main>
+</body>
+</html>
